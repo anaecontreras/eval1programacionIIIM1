@@ -1,0 +1,34 @@
+# Dependencias Node.js (ambos proyectos)
+/**/node_modules/
+/**/npm-debug.log*
+/**/yarn-debug.log*
+/**/yarn-error.log*
+
+# TypeScript específico (proyecto con TS)
+**/dist/
+**/build/
+**/*.tsbuildinfo
+**/.tsbuildinfo
+
+# Logs y temporales
+**/*.log
+**/coverage/
+**/.nyc_output
+**/.env*
+**/.DS_Store
+
+# IDEs y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Builds y outputs
+**/dist/
+**/build/
+**/.next/
+**/.nuxt/
+
+# OS específicos
+Thumbs.db
+ehthumbs.db
